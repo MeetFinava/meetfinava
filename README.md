@@ -1,135 +1,51 @@
-<h1 align="center">Hi 👋, I'm Meet Finava</h1>
-
-<h3 align="center">
-AI / Machine Learning Engineer | Deep Learning | Generative AI
-</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Meet Finava. I build AI agents and LLM applications with Python, LangChain and LangGraph." width="100%">
+</picture>
 
 <p align="center">
-Building intelligent systems with Machine Learning, Deep Learning and LLM technologies.
+  <a href="https://meetfinava.vercel.app/en"><img alt="Visit my portfolio" src="https://img.shields.io/badge/Visit_my_portfolio-9c3620?style=for-the-badge&logo=vercel&logoColor=white"></a>
+  <a href="https://meetfinava.vercel.app/de"><img alt="Portfolio auf Deutsch" src="https://img.shields.io/badge/Auf_Deutsch-1a1a1a?style=for-the-badge"></a>
+  <a href="https://www.linkedin.com/in/meet-finava-732417272/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge"></a>
+  <a href="https://x.com/meetfinava"><img alt="X" src="https://img.shields.io/badge/meetfinava-000000?style=for-the-badge&logo=x&logoColor=white"></a>
 </p>
 
+## 👋 Hi, I'm Meet
 
-## 🚀 About Me
+I build applications on large language models: **multi-agent systems**, **retrieval-augmented generation** and the **Python backends** around them. I also have project experience in deep learning and computer vision.
 
-I am an Artificial Intelligence enthusiast focused on building 
-real-world AI applications and scalable machine learning systems.
+- 💼 **Now:** AI / Machine Learning Engineer at Veda AI Lab, remote
+- 🎓 **Next:** M.Sc. AI for Industrial Applications at OTH Amberg-Weiden, from summer semester 2027
+- 🔎 **Looking for:** a working student role in applied AI / ML in Germany
+- 🇩🇪 **Learning:** German, A2 and working towards B1
 
-My interests include:
+## 🧩 What I've worked on
 
-🤖 Artificial Intelligence  
-🧠 Deep Learning  
-👁️ Computer Vision  
-🔥 Generative AI & LLM Applications  
-⚡ AI Agents & Agentic Workflows  
+| Project | What it is | Built with |
+| --- | --- | --- |
+| **VirtuCEO**<br><sub>Veda AI Lab · team of 6</sub> | A multi-agent system that automates work in SAP ERP: HR, FICO, MM and procurement | LangChain, LangGraph |
+| **Crompt AI**<br><sub>Benzatine Infotech · internship</sub> | Python backend integrations with the ChatGPT, Claude and Gemini APIs | Python, LangChain, LangGraph |
+| [**Meetrix AI**](https://github.com/MeetFinava/Meetrix_AI)<br><sub>Solo project</sub> | Ask questions about a PDF, or turn a prompt into an image, video or website | Python, FastAPI, LangChain, React |
+| [**Plant disease classification**](https://github.com/MeetFinava/plant-disease-classification-ai)<br><sub>Team project · [demo](https://plant-disease-web-ai.vercel.app)</sub> | Leaf-image classification with a CNN and MobileNet transfer learning. The public demo returns simulated results | TensorFlow / Keras, FastAPI, React |
+| **Helmet and number plate detection** | Real-time computer vision for traffic safety | YOLOv8, OCR, OpenCV |
 
+## 🛠️ Toolbox
 
-Currently learning and building:
-- Advanced Deep Learning architectures
-- Large Language Model applications
-- AI automation workflows
-- Production-ready ML systems
+**Generative AI and agents**<br>
+![LangChain](https://img.shields.io/badge/LangChain-1a1a1a?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1a1a1a?style=flat-square&logo=langgraph&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-1a1a1a?style=flat-square) ![LLM APIs](https://img.shields.io/badge/LLM_APIs-1a1a1a?style=flat-square) ![n8n](https://img.shields.io/badge/n8n-1a1a1a?style=flat-square&logo=n8n&logoColor=white)
 
+**Machine learning**<br>
+![PyTorch](https://img.shields.io/badge/PyTorch-1a1a1a?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-1a1a1a?style=flat-square&logo=tensorflow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-1a1a1a?style=flat-square&logo=scikitlearn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-1a1a1a?style=flat-square&logo=opencv&logoColor=white) ![YOLO](https://img.shields.io/badge/YOLO-1a1a1a?style=flat-square&logo=yolo&logoColor=white)
 
----
+**Languages**<br>
+![Python](https://img.shields.io/badge/Python-1a1a1a?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-1a1a1a?style=flat-square) ![C++](https://img.shields.io/badge/C%2B%2B-1a1a1a?style=flat-square&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-1a1a1a?style=flat-square&logo=javascript&logoColor=white) ![R](https://img.shields.io/badge/R-1a1a1a?style=flat-square&logo=r&logoColor=white)
 
-## 🛠️ Tech Stack
+**Backend, data and tools**<br>
+![FastAPI](https://img.shields.io/badge/FastAPI-1a1a1a?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-1a1a1a?style=flat-square&logo=flask&logoColor=white) ![Django](https://img.shields.io/badge/Django-1a1a1a?style=flat-square&logo=django&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1a1a1a?style=flat-square&logo=docker&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1a1a1a?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-1a1a1a?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-1a1a1a?style=flat-square&logo=mongodb&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-1a1a1a?style=flat-square&logo=linux&logoColor=white) ![Git](https://img.shields.io/badge/Git-1a1a1a?style=flat-square&logo=git&logoColor=white)
 
-
-### Programming Languages
-
-🐍 Python  
-🟨 JavaScript  
-🗄️ SQL  
-
-
-### Machine Learning
-
-TensorFlow | PyTorch | Scikit-learn | OpenCV
-
-
-### Generative AI
-
-LangChain | LangGraph | RAG | LLM APIs
-
-
-### Backend & Deployment
-
-FastAPI | Docker | Git | Linux
-
-
-### Frontend
-
-React | React Native
-
-
+**Frontend**<br>
+![React](https://img.shields.io/badge/React-1a1a1a?style=flat-square&logo=react&logoColor=white) ![React Native](https://img.shields.io/badge/React_Native-1a1a1a?style=flat-square&logo=react&logoColor=white)
 
 ---
 
-# 🔥 Featured Projects
-
-
-## 🌱 Plant Disease Classification AI
-
-Deep Learning based plant disease detection system.
-
-Features:
-- Image classification
-- Disease prediction
-- Confidence score
-- Treatment recommendation
-
-Tech:
-TensorFlow | CNN | FastAPI | React
-
-
-
-## 🏍️ Helmet Detection & Number Plate Recognition
-
-Real-time computer vision system for traffic safety.
-
-Tech:
-YOLOv8 | OCR | OpenCV
-
-
-
-## 🤖 AI Document Assistant
-
-Chat with your documents using modern AI techniques.
-
-Tech:
-LLM | RAG | Vector Database | LangChain
-
-
-
----
-
-## 📊 GitHub Stats
-
-
-![Meet's GitHub stats](https://github-readme-stats.vercel.app/api?username=MeetFinava&show_icons=true)
-
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MeetFinava)
-
-
----
-
-## 🌐 Connect With Me
-
-
-LinkedIn:
-https://www.linkedin.com/in/meet-finava-732417272/
-
-
-X:
-https://x.com/MeetFinava
-
-
-GitHub:
-https://github.com/MeetFinava
-
-
-
----
-
-⭐ Building AI systems that solve real-world problems.
+<p align="center"><i>I build AI applications, and I show how they work.</i></p>
