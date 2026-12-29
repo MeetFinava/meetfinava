@@ -26,7 +26,7 @@ I build applications on large language models: **multi-agent systems**, **retrie
 | **VirtuCEO**<br><sub>Veda AI Lab · team of 6</sub> | A multi-agent system that automates work in SAP ERP: HR, FICO, MM and procurement | LangChain, LangGraph |
 | **Crompt AI**<br><sub>Benzatine Infotech · internship</sub> | Python backend integrations with the ChatGPT, Claude and Gemini APIs | Python, LangChain, LangGraph |
 | [**Meetrix AI**](https://github.com/MeetFinava/Meetrix_AI)<br><sub>Solo project</sub> | Ask questions about a PDF, or turn a prompt into an image, video or website | Python, FastAPI, LangChain, React |
-| [**Plant disease classification**](https://github.com/MeetFinava/plant-disease-classification-ai)<br><sub>Team project · [demo](https://plant-disease-web-ai.vercel.app)</sub> | Leaf-image classification with a CNN and MobileNet transfer learning. The public demo returns simulated results | TensorFlow / Keras, FastAPI, React |
+| [**Plant disease classification**](https://github.com/MeetFinava/plant-disease-classification-ai)<br><sub>Team project</sub> | Leaf-image classification with a CNN and MobileNet transfer learning. The public code returns simulated results | TensorFlow / Keras, FastAPI, React |
 | **Helmet and number plate detection** | Real-time computer vision for traffic safety | YOLOv8, OCR, OpenCV |
 
 ## 🛠️ Toolbox
